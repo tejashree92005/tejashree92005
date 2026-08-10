@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a 3rd year B.E student
+I am in my third year pursuing a Bachelor of Engineering
 
 
 ## 🌐 Socials:
