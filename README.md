@@ -1,12 +1,12 @@
 # 💫 About Me:
-I am in my third year pursuing a Bachelor of Engineering
+🌱 I'm a 3rd-year AI & Data Science B.E Student<br>⚡ ML & Python Enthusiast <br>💬 Ask me about Python, Programming<br>🤝 Seeking Internship Opportunities<br>🔭 Reach out to me at nstejashree9@gmail.com
 
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_._.tejugowda._._) 
 
 # 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=tejashree92005&theme=transparent&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=tejashree92005&theme=transparent&hide_border=false)<br/>
